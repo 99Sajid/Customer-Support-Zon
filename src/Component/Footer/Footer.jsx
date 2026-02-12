@@ -3,7 +3,7 @@ import React from 'react';
 const Footer = () => {
     return (
         <div>
-        <footer className="flex flex-col lg:flex-row  lg:items-start items-center gap-4 justify-between bg-neutral text-xs text-gray-500 p-10">
+        <footer className="flex flex-col md:flex-row  lg:items-start items-center gap-4 justify-between bg-neutral text-xs text-gray-500 p-10">
   <nav className="grid gap-1">
     <h6 className="font-semibold text-lg text-base-100 text-center lg:text-let">CS--Ticket System</h6>
     <a className="link link-hover">The Customer Support Ticket System is</a>
