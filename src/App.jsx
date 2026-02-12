@@ -3,24 +3,39 @@ import Navbar from './Component/Navbar/Navbar'
 import Footer from './Component/Footer/Footer'
 import Banner from './Component/Banner/Banner'
 import ProblemsBody from './Component/ProblemsBody/ProblemsBody'  
-import { Suspense } from 'react'
+import { Suspense, } from 'react'
+import React, { useState } from 'react';
+import { useEffect } from 'react';
 
 function App() {
+  const [progressCount, setProgressCount] = useState(0);
+  const [resolvedCount, setResolvedCount] = useState(0);
+  const [data, setData]=useState([]);
 
-  const fatchData = async () => {
-    const res= await fetch("/public/Ticket/ticket.json")
-    return res.json();
-  }
-   const responseData=fatchData();
+  useEffect(() => {
+    const fetchData = async () => {
+      const res = await fetch("/Ticket/ticket.json");
+      const json = await res.json();
+      setData(json);
+    };
+    fetchData();
+  }, []);
+
+   
+    
 
   return (
     <>
     <Navbar></Navbar>
     
-    <Banner></Banner>
+    <Banner progressCount={progressCount} resolvedCount={resolvedCount}></Banner>
     
     <Suspense fallback={<div>Loading...</div>}>
-    <ProblemsBody responseData={responseData}></ProblemsBody>
+    {data !== 0? <ProblemsBody
+     data={data} setData={setData}
+      setProgressCount={setProgressCount}
+      setResolvedCount={setResolvedCount}
+     ></ProblemsBody> : <p className='text-center text-sm text-gray-500'>No tickets available.</p>}
     </Suspense>
     <Footer></Footer>
 
