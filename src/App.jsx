@@ -6,6 +6,7 @@ import ProblemsBody from './Component/ProblemsBody/ProblemsBody'
 import { Suspense, } from 'react'
 import React, { useState } from 'react';
 import { useEffect } from 'react';
+import { ToastContainer } from 'react-toastify';
 
 function App() {
   const [progressCount, setProgressCount] = useState(0);
@@ -21,9 +22,6 @@ function App() {
     fetchData();
   }, []);
 
-   
-    
-
   return (
     <>
     <Navbar></Navbar>
@@ -38,6 +36,7 @@ function App() {
      ></ProblemsBody> : <p className='text-center text-sm text-gray-500'>No tickets available.</p>}
     </Suspense>
     <Footer></Footer>
+    <ToastContainer />
 
     </>
   )

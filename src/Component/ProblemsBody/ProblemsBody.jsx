@@ -15,10 +15,10 @@ const ProblemsBody = ({ data, setData, setProgressCount, setResolvedCount}) => {
 
   const resolvedIds = new Set(resolvedTask.map(t => t.id));
 
-  // Remove resolved tasks from task
+  
   settask(prevTask => prevTask.filter(t => !resolvedIds.has(t.id)));
 
-  // Remove resolved tasks from data
+
   setData(prevData => prevData.filter(d => !resolvedIds.has(d.id)));
 
 }, [resolvedTask, setData, setResolvedCount]);
@@ -52,7 +52,7 @@ const ProblemsBody = ({ data, setData, setProgressCount, setResolvedCount}) => {
             </ProblemTask>):<p className='text-sm text-gray-500'>No task added yet.</p>
         }
         </div>
-        <div>
+        <div className='mt-5'>
         <h1>Resolved Tasks</h1>
         <div className='flex flex-col gap-2'>
         {

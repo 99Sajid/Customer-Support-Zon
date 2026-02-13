@@ -9,7 +9,7 @@
     "status": "Open",
     "category": "Authentication",
     "assignedTo": "Support Agent A",
-    "createdAt": "2024-11-15",
+    "createdAt": "2024/11/15",
     "updatedAt": "2024-11-15"
   },
   {
@@ -22,7 +22,7 @@
     "status": "Open",
     "category": "Billing",
     "assignedTo": "Support Agent B",
-    "createdAt": "2024-11-16",
+    "createdAt": "2024/11/16",
     "updatedAt": "2024-11-16"
   },
   {
@@ -35,7 +35,7 @@
     "status": "In-Progress",
     "category": "Billing",
     "assignedTo": "Support Agent C",
-    "createdAt": "2024-11-17",
+    "createdAt": "2024/11/17",
     "updatedAt": "2024-11-17"
   },
   {
@@ -48,7 +48,7 @@
     "status": "Open",
     "category": "Billing",
     "assignedTo": "Support Agent D",
-    "createdAt": "2024-11-18",
+    "createdAt": "2024/11/18",
     "updatedAt": "2024-11-18"
   },
   {
@@ -61,7 +61,7 @@
     "status": "Open",
     "category": "Technical",
     "assignedTo": "Support Agent A",
-    "createdAt": "2024-11-19",
+    "createdAt": "2024/11/19",
     "updatedAt": "2024-11-19"
   },
   {
@@ -74,7 +74,7 @@
     "status": "In-Progress",
     "category": "Refund",
     "assignedTo": "Support Agent B",
-    "createdAt": "2024-11-20",
+    "createdAt": "2024/11/20",
     "updatedAt": "2024-11-20"
   },
   {
@@ -87,7 +87,7 @@
     "status": "Open",
     "category": "Authentication",
     "assignedTo": "Support Agent C",
-    "createdAt": "2024-11-21",
+    "createdAt": "2024/11/21",
     "updatedAt": "2024-11-21"
   },
   {
@@ -100,7 +100,7 @@
     "status": "Open",
     "category": "Account",
     "assignedTo": "Support Agent D",
-    "createdAt": "2024-11-22",
+    "createdAt": "2024/11/22",
     "updatedAt": "2024-11-22"
   },
   {
@@ -113,8 +113,8 @@
     "status": "In-Progress",
     "category": "Subscription",
     "assignedTo": "Support Agent A",
-    "createdAt": "2024-11-23",
-    "updatedAt": "2024-11-23"
+    "createdAt": "2024/11/23",
+    "updatedAt": "2024/11/23"
   },
   {
     "id": 1010,
@@ -126,8 +126,8 @@
     "status": "Open",
     "category": "Orders",
     "assignedTo": "Support Agent B",
-    "createdAt": "2024-11-24",
-    "updatedAt": "2024-11-24"
+    "createdAt": "2024/11/24",
+    "updatedAt": "2024/11/24"
   },
   {
     "id": 1011,
@@ -139,8 +139,8 @@
     "status": "Open",
     "category": "Authentication",
     "assignedTo": "Support Agent C",
-    "createdAt": "2024-11-25",
-    "updatedAt": "2024-11-25"
+    "createdAt": "2024/11/25",
+    "updatedAt": "2024/11/25"
   },
   {
     "id": 1012,
@@ -152,8 +152,8 @@
     "status": "In-Progress",
     "category": "Billing",
     "assignedTo": "Support Agent D",
-    "createdAt": "2024-11-26",
-    "updatedAt": "2024-11-26"
+    "createdAt": "2024/11/26",
+    "updatedAt": "2024/11/26"
   },
   {
     "id": 1013,
@@ -165,8 +165,8 @@
     "status": "Open",
     "category": "Technical",
     "assignedTo": "Support Agent A",
-    "createdAt": "2024-11-27",
-    "updatedAt": "2024-11-27"
+    "createdAt": "2024/11/27",
+    "updatedAt": "2024/11/27"
   },
   {
     "id": 1014,
@@ -178,8 +178,8 @@
     "status": "Open",
     "category": "Account",
     "assignedTo": "Support Agent B",
-    "createdAt": "2024-11-28",
-    "updatedAt": "2024-11-28"
+    "createdAt": "2024/11/28",
+    "updatedAt": "2024/11/28"
   },
   {
     "id": 1015,
@@ -191,8 +191,8 @@
     "status": "In-Progress",
     "category": "Technical",
     "assignedTo": "Support Agent C",
-    "createdAt": "2024-11-29",
-    "updatedAt": "2024-11-29"
+    "createdAt": "2024/11/29",
+    "updatedAt": "2024/11/29"
   },
   {
     "id": 1016,
@@ -204,8 +204,8 @@
     "status": "Open",
     "category": "Orders",
     "assignedTo": "Support Agent D",
-    "createdAt": "2024-11-30",
-    "updatedAt": "2024-11-30"
+    "createdAt": "2024/11/30",
+    "updatedAt": "2024/11/30"
   },
   {
     "id": 1017,
@@ -217,8 +217,8 @@
     "status": "Open",
     "category": "Account",
     "assignedTo": "Support Agent A",
-    "createdAt": "2024-12-01",
-    "updatedAt": "2024-12-01"
+    "createdAt": "2024/12/01",
+    "updatedAt": "2024/12/01"
   },
   {
     "id": 1018,
@@ -230,8 +230,8 @@
     "status": "In-Progress",
     "category": "Orders",
     "assignedTo": "Support Agent B",
-    "createdAt": "2024-12-02",
-    "updatedAt": "2024-12-02"
+    "createdAt": "2024/12/02",
+    "updatedAt": "2024/12/02"
   },
   {
     "id": 1019,
@@ -243,8 +243,8 @@
     "status": "Open",
     "category": "Feature Request",
     "assignedTo": "Support Agent C",
-    "createdAt": "2024-12-03",
-    "updatedAt": "2024-12-03"
+    "createdAt": "2024/12/03",
+    "updatedAt": "2024/12/03"
   },
   {
     "id": 1020,
@@ -256,7 +256,7 @@
     "status": "Open",
     "category": "Technical",
     "assignedTo": "Support Agent D",
-    "createdAt": "2024-12-04",
-    "updatedAt": "2024-12-04"
+    "createdAt": "2024/12/04",
+    "updatedAt": "2024/12/04"
   }
 ]

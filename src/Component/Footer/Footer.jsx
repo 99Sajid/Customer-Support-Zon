@@ -3,9 +3,9 @@ import React from 'react';
 const Footer = () => {
     return (
         <div>
-        <footer className="flex flex-col md:flex-row  lg:items-start items-center gap-4 justify-between bg-neutral text-xs text-gray-500 p-10">
+        <footer className="flex flex-col md:flex-row  lg:items-start items-center gap-4 justify-between bg-black text-xs text-gray-500 p-10 border-b border-gray-700">
   <nav className="grid gap-1">
-    <h6 className="font-semibold text-lg text-base-100 text-center lg:text-let">CS--Ticket System</h6>
+    <h6 className="font-semibold text-lg text-base-100 text-center lg:text-left">CS--Ticket System</h6>
     <a className="link link-hover">The Customer Support Ticket System is</a>
     <a className="link link-hover">designed to manage user issues efficiently.</a>
     <a className="link link-hover">Users can submit complaints or queries through and</a>
@@ -40,6 +40,7 @@ const Footer = () => {
     <a className="link link-hover"><i className="fa-regular fa-envelope bg-white rounded-2xl"></i>support@cst.com</a>
   </nav>
 </footer>
+<div className="text-center text-xs text-white bg-black py-4">© 2024 CS--Ticket System. All rights reserved.</div>
         </div>
     );
 };

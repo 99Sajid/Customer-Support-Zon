@@ -1,4 +1,5 @@
 import React from 'react';
+import { toast } from 'react-toastify';
 
 const ProblemTask = ({task,resolvedTask, setResolvedTask, setResolvedCount, setProgressCount}) => {
     const handleCompleted = (task) => {
@@ -6,6 +7,7 @@ const ProblemTask = ({task,resolvedTask, setResolvedTask, setResolvedCount, setP
             const updatedResolvedTask = [...resolvedTask, task];
             setResolvedTask(updatedResolvedTask);
         }
+        toast("Task marked as completed,successfully!");
         setResolvedCount(prev => prev + 1);
         setProgressCount(prev => prev - 1);
     };
